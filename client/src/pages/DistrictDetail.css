@@ -1,0 +1,517 @@
+/* District Detail Page Styles */
+
+.district-detail {
+  min-height: calc(100vh - 80px);
+  padding: 30px 24px;
+  background: linear-gradient(180deg, #f2f5ff 0%, #eef3ff 45%, #fdfdff 100%);
+}
+
+.loading-state,
+.empty-state {
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 100px);
+}
+
+.status-card,
+.loading-card {
+  background: white;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(16, 24, 40, 0.12);
+  text-align: center;
+  width: min(600px, 90vw);
+}
+
+.primary-button {
+  margin-top: 24px;
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(79, 70, 229, 0.18);
+}
+
+.hero-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(320px, 1fr);
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.hero-copy,
+.hero-side {
+  background: white;
+  border-radius: 32px;
+  padding: 32px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.08);
+}
+
+.hero-copy {
+  display: grid;
+  gap: 24px;
+}
+
+.back-btn {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+  width: fit-content;
+}
+
+.back-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(99, 102, 241, 0.12);
+  color: #4338ca;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+}
+
+.hero-title h1 {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  margin: 0;
+  line-height: 1.02;
+  color: #111827;
+}
+
+.hero-title p {
+  max-width: 72ch;
+  color: #475569;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.hero-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.overview-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 24px;
+  display: grid;
+  gap: 12px;
+}
+
+.overview-title {
+  font-size: 0.9rem;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.overview-card strong {
+  font-size: 2rem;
+  color: #111827;
+}
+
+.detail-text {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.hero-side {
+  display: grid;
+  gap: 20px;
+}
+
+.side-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.side-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.side-card-header span {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.risk-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.layer-pill {
+  background: rgba(99, 102, 241, 0.12);
+  color: #4338ca;
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.risk-chart {
+  margin-top: 18px;
+}
+
+.chart-label {
+  display: block;
+  color: #64748b;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.risk-bar {
+  position: relative;
+  height: 16px;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.risk-pointer {
+  position: absolute;
+  top: -4px;
+  width: 16px;
+  height: 24px;
+  border-radius: 8px;
+  background: #111827;
+  box-shadow: 0 4px 14px rgba(17, 24, 39, 0.2);
+}
+
+.contact-list {
+  display: grid;
+  gap: 14px;
+}
+
+.contact-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 16px 18px;
+}
+
+.contact-row strong {
+  color: #111827;
+}
+
+.section-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 32px;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.05);
+  padding: 28px;
+}
+
+.card-strong {
+  padding: 32px;
+}
+
+.section-heading-card {
+  font-size: 1.45rem;
+  margin-bottom: 22px;
+  color: #111827;
+}
+
+.alerts-grid,
+.resources-grid,
+.modern-shelters,
+.history-list {
+  display: grid;
+  gap: 18px;
+}
+
+.alert-card.modern-alert,
+.resource-card,
+.modern-shelter-card,
+.modern-history-card {
+  border-radius: 24px;
+  padding: 22px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.alert-card.modern-alert {
+  display: grid;
+  gap: 16px;
+}
+
+.alert-header,
+.history-header,
+.shelter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.alert-header h4,
+.resource-card h4,
+.modern-shelter-card h4,
+.modern-history-card h4 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #111827;
+}
+
+.alert-message,
+.resource-card p,
+.modern-shelter-card p,
+.modern-history-card p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.75;
+}
+
+.severity-badge {
+  padding: 8px 14px;
+  border-radius: 999px;
+  color: white;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.resource-card {
+  display: grid;
+  gap: 14px;
+}
+
+.resource-icon {
+  font-size: 2rem;
+}
+
+.map-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.map-container,
+.map-container.modern-map {
+  width: 100%;
+  min-height: 340px;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.modern-shelters {
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.modern-history-list {
+  grid-template-columns: 1fr;
+}
+
+.modern-history-card {
+  display: grid;
+  gap: 18px;
+}
+
+.disaster-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.stat-item {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.stat-item span {
+  display: block;
+  color: #64748b;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.stat-item strong,
+.stat-value {
+  font-size: 1.25rem;
+  color: #111827;
+}
+
+.capacity-badge {
+  background: rgba(59, 130, 246, 0.12);
+  color: #1d4ed8;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 10px 14px;
+}
+
+.empty-panel {
+  padding: 28px;
+  border-radius: 24px;
+  background: #f8fafc;
+  color: #475569;
+  border: 1px dashed #cbd5e1;
+}
+
+.recommendations-section {
+  background: linear-gradient(135deg, #fff9f0 0%, #ffe8d6 100%);
+  border: 2px solid rgba(255, 183, 77, 0.3);
+}
+
+.recommendations {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.recommendations ul {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.recommendations li {
+  padding: 20px 0;
+  color: #333;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.recommendations li:hover {
+  padding-left: 15px;
+  background: linear-gradient(135deg, #fff9f0 0%, transparent 100%);
+}
+
+.recommendations li:last-child {
+  border-bottom: none;
+}
+
+.recommendations strong {
+  color: #667eea;
+  font-weight: 800;
+}
+
+@media (max-width: 1024px) {
+  .hero-panel,
+  .section-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-copy,
+  .hero-side,
+  .card,
+  .status-card,
+  .loading-card {
+    padding: 22px;
+  }
+
+  .hero-tag,
+  .back-btn,
+  .status-card,
+  .loading-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-title h1 {
+    font-size: 2.5rem;
+  }
+
+  .map-container,
+  .map-container.modern-map {
+    min-height: 300px;
+  }
+
+  .alerts-grid,
+  .resources-grid,
+  .modern-shelters,
+  .history-list,
+  .disaster-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .recommendations li {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .district-detail {
+    padding: 20px 16px;
+  }
+
+  .hero-copy,
+  .hero-side,
+  .card,
+  .status-card,
+  .loading-card {
+    padding: 18px;
+  }
+
+  .hero-tag,
+  .back-btn {
+    width: 100%;
+  }
+
+  .hero-title h1 {
+    font-size: 2rem;
+  }
+
+  .hero-title p {
+    font-size: 1rem;
+  }
+
+  .map-container,
+  .map-container.modern-map {
+    min-height: 240px;
+  }
+}
